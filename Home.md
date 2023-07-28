@@ -2,7 +2,9 @@
 ![IMG_3639](https://github.com/YogaDivineSoul/yogapranav/assets/140737473/2e35b7e4-5d85-4065-b259-d3733ec4b0be)
 
 Welcome to the yogapranav wiki!
+
 Yoga Divine Soul is my very own passion project filled with unique and engaging services. Explore my site and all that I have to offer.
+
 Mission:
 
 To help millions of people live a HAPPY and HEALTHY Life
